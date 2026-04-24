@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1053403097519",
+    "project_id": "jeevandhara-31f37",
+    "storage_bucket": "jeevandhara-31f37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053403097519:android:db6a05a8830df4f217675a",
+        "android_client_info": {
+          "package_name": "com.example.jeevan_dhara"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-3e0YOgC1MwEVTHYQwyowQl5XdtFc9j0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
